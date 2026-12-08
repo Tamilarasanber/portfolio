@@ -168,7 +168,7 @@ const Hero = () => {
                 className="aspect-[35/45] w-full bg-indigo-50 bg-no-repeat"
                 style={{
                   backgroundImage: `url(${myprofileimg})`,
-                  backgroundSize: "auto 300%",
+                  backgroundSize: "auto 150%",
                   backgroundPosition: "50% 8%",
                 }}
               />
